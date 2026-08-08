@@ -11,6 +11,8 @@ const collectionLabels = {
   offer: "عرض خاص"
 };
 
+const defaultSizeRange = "M إلى 3XL";
+
 const products = [
   {
     id: "shahd-set",
@@ -19,7 +21,7 @@ const products = [
     collections: ["featured", "new", "bestseller"],
     price: 800,
     comparePrice: null,
-    badge: "المنتج الحقيقي",
+    badge: "متوفر الآن",
     image: "assets/images/products/shahd-main.jpeg",
     gallery: [
       "assets/images/products/shahd-main.jpeg",
@@ -33,6 +35,7 @@ const products = [
       "سوت كاملة عملية جدًا بطرق لبس متعددة: كاردي، دريس، أو سوت كاملة بإحساس أنيق ومريح.",
     material: "كتان لوريس",
     color: "اللون المعروض فقط",
+    sizes: defaultSizeRange,
     tags: ["عملي", "متعدد الاستخدام", "كتان", "أزرق", "يومي"],
     details: [
       "الخامة: كتان لوريس، ميكس بين الكتان الفرنساوي والاسباني.",
@@ -44,150 +47,201 @@ const products = [
       "هذه القطعة هي قلب الافتتاح الحقيقي للبراند: سوت عملية بخامة مريحة ولمعة هادئة جدًا، مصممة لتمنحك أكثر من لوك من نفس المجموعة بدون أن تفقد أناقتها. مناسبة للجامعة، المشاوير، الزيارات، وحتى اللوك الهادئ في يوم طويل."
   },
   {
-    id: "julnar-royal",
-    name: "سوت جلنار الملكي",
-    category: "سوتات چيب",
-    collections: ["featured", "bestseller"],
-    price: 920,
-    comparePrice: 990,
-    badge: "إطلالة Boutique",
-    image: "assets/images/products/generated-burgundy-set.png",
-    gallery: ["assets/images/products/generated-burgundy-set.png"],
-    teaser:
-      "لون برغندي راقٍ مع انسياب أنثوي واضح، مثالي للمرأة التي تريد حضورًا فخمًا بهدوء.",
-    material: "كتان ناعم ممزوج بكريب خفيف",
-    color: "برغندي ملكي",
-    tags: ["فاخر", "برغندي", "سهرة هادئة", "محتشم"],
-    details: [
-      "يتكون من طبقة داخلية انسيابية مع قطعة خارجية مفتوحة.",
-      "قماش خفيف ذو سقوط ناعم مناسب للزيارات والمناسبات الهادئة.",
-      "لون غني مستوحى من هوية الملكة البصرية."
-    ],
-    description:
-      "صُمم هذا السوت ليعطيك حضورًا راقيًا من أول لحظة. اللون البرغندي هنا هو العنصر البطولي، لكن بدون حدة بصرية، لذلك يبقى مناسبًا لإطلالات المساء أو الخروجات الأنيقة الخفيفة."
-  },
-  {
-    id: "nour-alrimal",
-    name: "دريس نور الرمال",
-    category: "دريسات",
-    collections: ["featured", "new", "offer"],
-    price: 790,
-    comparePrice: 870,
-    badge: "هدوء راقٍ",
-    image: "assets/images/products/generated-beige-set.png",
-    gallery: ["assets/images/products/generated-beige-set.png"],
-    teaser:
-      "لون رملي هادئ بخطوط ناعمة وسقوط مريح جدًا، مناسب للمرأة التي تحب الفخامة الهادئة.",
-    material: "كتان ممزوج بملمس مطفي",
-    color: "بيج رملي",
-    tags: ["محايد", "يومي", "بيج", "عملي"],
-    details: [
-      "إطلالة مناسبة لنهار كامل بفضل خفة القماش وهدوء اللون.",
-      "التنسيق سهل جدًا مع الطرح البيج والموكا.",
-      "ستايل ناعم يلائم اليومي والزيارات واللقاءات الخفيفة."
-    ],
-    description:
-      "قطعة ناعمة ومريحة بصريًا وعمليًا، تمنحك إحساسًا مترفًا لكن غير متكلف. دريس نور الرمال مثالي لمن تحب الألوان المحايدة والنظيفة مع حضور أنيق في كل وقت."
-  },
-  {
-    id: "layal-abaya",
-    name: "عباية ليال الملكية",
+    id: "wahj-abaya",
+    name: "عباية وهج",
     category: "عبايات",
-    collections: ["featured", "bestseller", "offer"],
-    price: 930,
-    comparePrice: 1020,
-    badge: "الأكثر طلبًا",
-    image: "assets/images/products/generated-black-abaya.png",
-    gallery: ["assets/images/products/generated-black-abaya.png"],
+    collections: ["featured", "new"],
+    price: 950,
+    comparePrice: null,
+    badge: "جديد الآن",
+    image: "assets/images/products/wahj-main.jpeg",
+    gallery: [
+      "assets/images/products/wahj-main.jpeg",
+      "assets/images/products/wahj-look-1.jpeg",
+      "assets/images/products/wahj-look-2.jpeg",
+      "assets/images/products/wahj-look-3.jpeg"
+    ],
     teaser:
-      "عباية سوداء راقية بتطريز هادئ جدًا يضيف قيمة بصرية بدون مبالغة.",
-    material: "كريب انسيابي بتفاصيل تطريز ناعمة",
-    color: "أسود كلاسيكي",
-    tags: ["عباية", "أسود", "مناسبات", "وقار"],
+      "عباية ملحفة بستايل خليجي شيك جدًا ولمعة هادئة تعطي حضورًا فخمًا من أول نظرة.",
+    material: "جاكار حرير",
+    color: "الهافان",
+    sizes: "M إلى 4XL",
+    tags: ["عباية", "ملحفة", "خليجي", "هافان", "جاكار", "حرير"],
     details: [
-      "تطريز تون على تون عند الحواف والأكمام.",
-      "إطلالة مثالية للمناسبات الخفيفة والزيارات الراقية.",
-      "تعطي طولًا بصريًا أنيقًا مع تنسيق طرح بيج أو عاجي."
+      "عباية ملحفة بستايل خليجي شيك جدًا بانسياب مريح وراقٍ.",
+      "الخامة: جاكار حرير بملمس ناعم ولمعة فخمة هادئة.",
+      "متاحة بمقاسات بداية من M إلى 4XL.",
+      "متاحة بجميع الأطوال وباللون المعروض فقط: الهافان."
     ],
     description:
-      "هذه العباية مصممة للمرأة التي تحب الأساسيات لكن ترفض العادية. الأسود هنا فخم، نظيف، ويكتسب عمقه من التطريز الهادئ والحضور العام للقطعة."
+      "عباية وهج قطعة خليجية أنيقة مصممة لمن تحب الحضور الهادئ المميز. خامة الجاكار الحرير تمنحها فخامة واضحة بدون مبالغة، بينما درجة الهافان تضيف دفئًا راقيًا يجعلها مناسبة للزيارات والخروجات الهادئة والطلعات الأنيقة."
   },
   {
-    id: "rose-hijab",
-    name: "طرحة روز ناعمة",
-    category: "طرح",
+    id: "ons-dress",
+    name: "دريس أُنس",
+    category: "دريسات",
+    collections: ["featured", "new"],
+    price: 750,
+    comparePrice: null,
+    badge: "جديد الآن",
+    image: "assets/images/products/ons-main.jpeg",
+    gallery: [
+      "assets/images/products/ons-main.jpeg",
+      "assets/images/products/ons-look-1.jpeg",
+      "assets/images/products/ons-look-2.jpeg",
+      "assets/images/products/ons-look-3.jpeg",
+      "assets/images/products/ons-look-4.jpeg",
+      "assets/images/products/ons-look-5.jpeg",
+      "assets/images/products/ons-look-6.jpeg",
+      "assets/images/products/ons-look-7.jpeg"
+    ],
+    teaser:
+      "دريس ملحفة ناعم جدًا بإحساس أنثوي هادئ ولون بيبي روز يفتح الإطلالة بشكل رقيق وواضح.",
+    material: "كتان فرنساوي مستورد",
+    color: "بيبي روز - بينك",
+    sizes: defaultSizeRange,
+    tags: ["دريس", "ملحفة", "بيبي روز", "بينك", "كتان", "ناعم"],
+    details: [
+      "دريس ملحفة بانسياب مريح ولمسة ناعمة مناسبة للاستخدام اليومي والخروجات الهادئة.",
+      "الخامة: كتان فرنساوي مستورد بخفة مريحة وشكل أنيق على الجسم.",
+      "متاح بمقاسات بداية من M إلى 3XL.",
+      "متاح بجميع الأطوال وباللون المعروض فقط: بيبي روز، بينك."
+    ],
+    description:
+      "دريس أُنس قطعة ناعمة جدًا مصممة لإطلالة هادئة ومريحة من غير أي تكلف. خامة الكتان الفرنساوي المستورد تعطيه حضورًا مرتبًا وخفيفًا، بينما درجة البيبي روز تضيف لمسة أنثوية ناعمة تناسب النهار والمشاوير والطلعات البسيطة الأنيقة."
+  },
+  {
+    id: "khuta-long-shirt",
+    name: "لونج شميز خطى",
+    category: "دريسات",
+    collections: ["featured", "new"],
+    price: 800,
+    comparePrice: null,
+    badge: "متعدد الاستخدام",
+    image: "assets/images/products/khuta-main.jpeg",
+    gallery: [
+      "assets/images/products/khuta-main.jpeg",
+      "assets/images/products/khuta-look-1.jpeg",
+      "assets/images/products/khuta-look-2.jpeg",
+      "assets/images/products/khuta-look-3.jpeg",
+      "assets/images/products/khuta-look-4.jpeg",
+      "assets/images/products/khuta-look-5.jpeg",
+      "assets/images/products/khuta-look-6.jpeg"
+    ],
+    teaser:
+      "لونج شميز عملي يتلبس كدريس مقفول بالزراير أو كاردي أوبن، مع خامة مقلمة تعطيه حضورًا شيكًا وواضحًا.",
+    material: "كتان مقلم",
+    color: "أسود، زيتي، كحلي، رصاصي",
+    sizes: defaultSizeRange,
+    tags: ["لونج شميز", "دريس", "كاردي", "كتان", "مقلم", "أسود", "زيتي", "كحلي", "رصاصي"],
+    details: [
+      "لونج شميز يمكن لبسه كدريس مقفول بالزراير أو كاردي أوبن حسب الستايل المطلوب.",
+      "الخامة: كتان مقلم عملي ومريح ومناسب للاستخدام اليومي.",
+      "متاح بمقاسات بداية من M إلى 3XL.",
+      "متاح بجميع الأطوال وبألوان: الأسود، الزيتي، الكحلي، الرصاصي."
+    ],
+    description:
+      "لونج شميز خطى قطعة ذكية جدًا في التنسيق، لأنها تعطيك أكثر من طريقة لبس من نفس الموديل. تصميمه المقلم وخط الزراير الأمامي يمنحانه حضورًا شيكًا، بينما الخامة العملية تجعله مناسبًا للجامعة والمشاوير والخروجات الهادئة."
+  },
+  {
+    id: "sidra-dress",
+    name: "دريس سدرة",
+    category: "دريسات",
     collections: ["new", "offer"],
-    price: 160,
-    comparePrice: 185,
-    badge: "لون الموسم",
-    image: "assets/images/products/generated-hijabs.png",
-    gallery: ["assets/images/products/generated-hijabs.png"],
+    price: 750,
+    comparePrice: null,
+    badge: "أوفر سايز",
+    image: "assets/images/products/sidra-main.jpeg",
+    gallery: [
+      "assets/images/products/sidra-main.jpeg",
+      "assets/images/products/sidra-look-1.jpeg",
+      "assets/images/products/sidra-look-2.jpeg",
+      "assets/images/products/sidra-look-3.jpeg",
+      "assets/images/products/sidra-look-4.jpeg",
+      "assets/images/products/sidra-look-5.jpeg",
+      "assets/images/products/sidra-look-6.jpeg",
+      "assets/images/products/sidra-look-7.jpeg",
+      "assets/images/products/sidra-look-8.jpeg",
+      "assets/images/products/sidra-look-9.jpeg",
+      "assets/images/products/sidra-look-10.jpeg",
+      "assets/images/products/sidra-look-11.jpeg",
+      "assets/images/products/sidra-look-12.jpeg",
+      "assets/images/products/sidra-look-13.jpeg",
+      "assets/images/products/sidra-look-14.jpeg",
+      "assets/images/products/sidra-look-15.jpeg"
+    ],
     teaser:
-      "وردي هادئ يرفع الإطلالة ويعطيها لمسة ناعمة من غير أن يسرق التركيز من القطعة الأساسية.",
-    material: "قماش خفيف بملمس ناعم",
-    color: "Dusty Rose",
-    tags: ["طرح", "وردي", "ناعم", "تكميل لوك"],
+      "دريس أوفر سايز ناعم مع حزام يحدد شكل الدريس، مناسب للصيف بإحساس مريح وستايل أنيق.",
+    material: "SBH طرية جدًا",
+    color: "برجاندي وكحلي",
+    sizes: defaultSizeRange,
+    tags: ["دريس", "أوفر سايز", "حزام", "SBH", "صيفي", "برجاندي", "كحلي"],
     details: [
-      "مناسبة للدريسات واللوك المحايد.",
-      "خفيفة وسهلة اللف وتناسب الاستخدام اليومي.",
-      "درجتها الهادئة تجعلها مناسبة للتصوير والإطلالات الأنثوية."
+      "دريس أوفر سايز مع حزام يحدد شكل الدريس ويمنحك أكثر من ستايل في اللبس.",
+      "الخامة: SBH طرية جدًا ومناسبة للصيف وخفيفة في الحركة.",
+      "متاح بمقاسات بداية من M إلى 3XL.",
+      "متاح بجميع الأطوال وباللونين: البرجاندي والكحلي."
     ],
     description:
-      "طرحة تكمل الإطلالة بدل أن تنافسها. اختيار ذكي عندما تريدين لمسة لونية ناعمة ترفع اللوك وتبقيه متوازنًا."
+      "دريس سدرة مصمم لراحة واضحة مع شكل أنيق في نفس الوقت. قصة الأوفر سايز تمنحك حرية في الحركة، بينما الحزام يضيف لمسة أنثوية مرتبة عند الحاجة. خامته الصيفية الناعمة تجعله مناسبًا للنهار والخروجات والمشاوير الطويلة.",
+    variantShowcase: {
+      label: "لون إضافي",
+      title: "متوفر أيضًا باللون الكحلي",
+      description:
+        "نفس قصة دريس سدرة متاحة أيضًا بدرجة كحلي هادئة لمحبات الألوان الداكنة الناعمة.",
+      images: [
+        "assets/images/products/sidra-navy-1.jpeg",
+        "assets/images/products/sidra-navy-2.jpeg",
+        "assets/images/products/sidra-navy-3.jpeg"
+      ]
+    }
   },
   {
-    id: "moka-hijab",
-    name: "طرحة موكا هادئة",
-    category: "طرح",
-    collections: ["bestseller"],
-    price: 180,
+    id: "bayan-dress",
+    name: "دريس بيان",
+    category: "دريسات",
+    collections: ["featured", "bestseller"],
+    price: 750,
     comparePrice: null,
-    badge: "تناسق يومي",
-    image: "assets/images/products/generated-hijabs.png",
-    gallery: ["assets/images/products/generated-hijabs.png"],
+    badge: "زراير كبس",
+    image: "assets/images/products/bayan-main.jpeg",
+    gallery: [
+      "assets/images/products/bayan-main.jpeg",
+      "assets/images/products/bayan-look-1.jpeg",
+      "assets/images/products/bayan-look-2.jpeg",
+      "assets/images/products/bayan-look-3.jpeg",
+      "assets/images/products/bayan-look-4.jpeg",
+      "assets/images/products/bayan-look-5.jpeg",
+      "assets/images/products/bayan-look-6.jpeg",
+      "assets/images/products/bayan-look-7.jpeg",
+      "assets/images/products/bayan-look-8.jpeg",
+      "assets/images/products/bayan-look-9.jpeg",
+      "assets/images/products/bayan-look-10.jpeg",
+      "assets/images/products/bayan-look-11.jpeg",
+      "assets/images/products/bayan-look-12.jpeg"
+    ],
     teaser:
-      "درجة موكا مريحة ومرنة في التنسيق، خاصة مع السوتات البيج والعبايات الداكنة.",
-    material: "نسيج خفيف بانسياب هادئ",
-    color: "Taupe Mocha",
-    tags: ["طرح", "موكا", "محايد", "عملي"],
+      "دريس بزراير كبس مميزة وشيك جدًا، ينفع ككاردي أوبن أو يتقفل ليصبح دريس عملي وأنيق.",
+    material: "فريسكا مستورد",
+    color: "البني فقط",
+    sizes: defaultSizeRange,
+    tags: ["دريس", "كاردي", "أوبن", "زراير كبس", "فريسكا", "بني", "صيفي"],
     details: [
-      "خيار آمن لتنسيق يومي أنيق.",
-      "تلائم أغلب الدرجات المحايدة والبرغندي والأسود.",
-      "مريحة في اللف ومناسبة للدوام والمشاوير."
+      "دريس بزراير كبس مميزة يمكن لبسه ككاردي أوبن أو يتقفل بالكامل كدريس.",
+      "الخامة: فريسكا مستورد مناسبة جدًا للصيف وعملية في اللبس اليومي.",
+      "متاح بمقاسات بداية من M إلى 3XL.",
+      "متاح باللون المعروض فقط: البني."
     ],
     description:
-      "طرحة موكا هادئة صممت لتبقى اختيارك المتكرر، لأنها تخدم أكثر من قطعة وتعطي الإطلالة لمسة منظمة ونظيفة."
-  },
-  {
-    id: "burgundy-hijab",
-    name: "طرحة برغندي ملكية",
-    category: "طرح",
-    collections: ["featured"],
-    price: 195,
-    comparePrice: null,
-    badge: "مطابقة للهوية",
-    image: "assets/images/products/generated-hijabs.png",
-    gallery: ["assets/images/products/generated-hijabs.png"],
-    teaser:
-      "درجتها البرغندية الغنية مثالية مع الإطلالات المحايدة أو كقطعة ملفتة أنيقة بمفردها.",
-    material: "قماش مطفي بخفة فاخرة",
-    color: "Burgundy",
-    tags: ["طرح", "برغندي", "فاخر", "مميز"],
-    details: [
-      "تعطي قوة لونية أنيقة بدون قسوة.",
-      "مثالية مع البيج والعاجي والأسود.",
-      "قطعة مكمّلة لستايل الملكة البصري."
-    ],
-    description:
-      "إذا كنتِ تحبين التفاصيل اللونية القوية والراقية، فهذه الطرحة تعطي اللوك لمسة محسوبة جدًا وتربطه مباشرة بهوية البراند."
+      "دريس بيان يجمع بين العملية والستايل في قطعة واحدة. خط الزراير الكباس يسهّل تنسيقه بأكثر من طريقة، والخامة الفريسكا المستوردة تمنحه خفة مريحة جدًا للصيف، لذلك يبقى اختيارًا مناسبًا لليومي والخروجات البسيطة الأنيقة."
   }
 ];
 
 const sectionConfigs = {
-  featured: { limit: 3, emptyTitle: "لا توجد منتجات مميزة مطابقة الآن." },
-  new: { limit: 3, emptyTitle: "لا توجد قطع جديدة مطابقة للبحث الحالي." },
-  bestseller: { limit: 3, emptyTitle: "لا توجد منتجات من الأكثر مبيعًا مطابقة الآن." },
-  offer: { limit: 3, emptyTitle: "لا توجد عروض مطابقة للفلاتر الحالية." }
+  featured: { limit: 6, emptyTitle: "لا توجد منتجات مميزة مطابقة الآن." },
+  new: { limit: 6, emptyTitle: "لا توجد قطع جديدة مطابقة للبحث الحالي." },
+  bestseller: { limit: 6, emptyTitle: "لا توجد منتجات من الأكثر مبيعًا مطابقة الآن." },
+  offer: { limit: 6, emptyTitle: "لا توجد عروض مطابقة للفلاتر الحالية." }
 };
 
 const state = {
@@ -261,6 +315,7 @@ function buildWhatsappUrl(message) {
 }
 
 function buildProductCard(product, collectionKey) {
+  const sizeRange = product.sizes || defaultSizeRange;
   const compareMarkup = product.comparePrice
     ? `<span class="product-price__compare">${formatPrice(product.comparePrice)}</span>`
     : "";
@@ -289,6 +344,9 @@ function buildProductCard(product, collectionKey) {
         <ul class="product-card__points">
           ${pointsMarkup}
         </ul>
+        <p class="product-card__sizes">
+          متاحة بمقاسات بداية من <strong>${sizeRange}</strong>
+        </p>
         <div class="product-card__footer">
           <div class="product-price">
             <strong>${formatPrice(product.price)}</strong>
@@ -372,6 +430,7 @@ function setActiveFilterButton() {
 function openProductModal(productId) {
   const product = getProductById(productId);
   if (!product) return;
+  const sizeRange = product.sizes || defaultSizeRange;
 
   const galleryMarkup = product.gallery
     .map((image, index) => `<img src="${image}" alt="${product.name} - صورة ${index + 1}" loading="lazy" />`)
@@ -380,6 +439,26 @@ function openProductModal(productId) {
   const detailsMarkup = product.details
     .map((detail) => `<li>${detail}</li>`)
     .join("");
+
+  const variantShowcaseMarkup = product.variantShowcase
+    ? `
+        <div class="product-modal__variant">
+          <div class="product-modal__variant-copy">
+            <span>${product.variantShowcase.label}</span>
+            <strong>${product.variantShowcase.title}</strong>
+            <p>${product.variantShowcase.description}</p>
+          </div>
+          <div class="product-modal__variant-grid">
+            ${product.variantShowcase.images
+              .map(
+                (image, index) =>
+                  `<img src="${image}" alt="${product.variantShowcase.title} - صورة ${index + 1}" loading="lazy" />`
+              )
+              .join("")}
+          </div>
+        </div>
+      `
+    : "";
 
   productModalContent.innerHTML = `
     <div class="product-modal__layout">
@@ -403,10 +482,14 @@ function openProductModal(productId) {
               : `<span>سعر حالي</span>`
           }
         </div>
+        <div class="product-modal__size-note">
+          متاحة بمقاسات بداية من <strong>${sizeRange}</strong>
+        </div>
         <p class="product-modal__description">${product.description}</p>
         <ul class="product-modal__details">
           ${detailsMarkup}
         </ul>
+        ${variantShowcaseMarkup}
         <div class="product-modal__cta">
           <a
             class="btn btn--primary"
